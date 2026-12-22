@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestión de permisos en Chile</title>
+<meta name="description" content="Gestiona cada proyecto: mira en qué va cada permiso y cuánto demora cada experto, compara cada demora con lo habitual y consulta conversando con un agente.">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="config.js"></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#inicio" aria-label="Inicio">
+      <span class="logo" aria-hidden="true"><span data-inicial>P</span></span>
+      <span data-nombre>La plataforma</span>
+    </a>
+    <nav aria-label="Secciones" class="nav">
+      <a href="#producto">Producto</a>
+      <a href="#agente">Agente</a>
+      <a href="#motor">Motor de permisos</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
+    <a class="btn chico-m" href="#contacto">Solicitar una demostración</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-txt">
+    <p class="pill"><span class="punto"></span>Velocidad y control</p>
+    <h1>Gestiona cada proyecto y <em>reduce el tiempo de tramitación.</em></h1>
+    <p class="bajada">Revisa los comentarios de la autoridad y responde las adendas más rápido, con borradores listos y la norma a mano. Ve cada permiso, cada experto y cada demora frente a lo habitual, todo en un solo lugar.</p>
+    <div class="acciones">
+      <a class="btn grande" href="#contacto">Solicitar una demostración</a>
+      <a class="btn sec grande" href="#producto">Ver el producto</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="ventana rv" role="img" aria-label="Maqueta de la plataforma: a la izquierda una conversación con el agente, que responde cuál permiso va más lento y propone cambiar el experto pidiendo confirmación; a la derecha, el panel del proyecto con sus permisos y sus tiempos frente a lo habitual.">
+      <div class="v-barra" aria-hidden="true"><i></i><i></i><i></i><span class="v-url">app · Agente</span></div>
+      <div class="v-cuerpo" aria-hidden="true">
+        <aside class="v-lado">
+          <span class="v-item act"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></svg>Agente</span>
+          <span class="v-item"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>Proyectos</span>
+          <span class="v-item"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0112 0"/></svg>Expertos</span>
+          <span class="v-item"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0112 0v6l1.5 2h-15z"/></svg>Alertas <b class="cnt">1</b></span>
+        </aside>
+
+        <div class="v-chat">
+          <div class="vc-msg u">¿Qué va más lento en Mina Cordillera Sur?</div>
+          <div class="vc-msg a">El <strong>depósito de relaves</strong> lleva 9 días en la observación 2; lo habitual en tu historial es 6 (3 casos). Lo tramita la Consultora Altamar.</div>
+          <div class="vc-msg u">Pásalo al Estudio Brandt &amp; Cía.</div>
+          <div class="vc-msg a">Propongo este cambio:
+            <div class="vc-prop"><span class="chip-ia"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></svg>Propuesta</span>
+              <strong>Cambiar experto · Depósito de relaves</strong>
+              <span class="peq">Consultora Altamar → Estudio Brandt &amp; Cía.</span>
+              <div class="confirma"><span class="btn chico">Confirmar</span><span class="btn sec chico">Cancelar</span></div>
+            </div>
+          </div>
+          <div class="vc-input">Pregunta por tus proyectos, permisos o expertos…<span class="vc-send"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </div>
+
+        <aside class="v-panel">
+          <div class="vp-tit"><strong>Expansión Mina Cordillera Sur</strong><span class="peq">cobre · 3 permisos requeridos</span></div>
+          <div class="vp-fila"><div class="vp-n"><strong>Depósito de relaves</strong><span class="badge warn">Más lento</span></div><div class="v-bar"><i class="rojo" style="--w:100%"></i><b style="left:66%"></b></div><span class="peq">9 d · habitual 6 d</span></div>
+          <div class="vp-fila"><div class="vp-n"><strong>Botadero de estériles</strong><span class="badge ok">Habitual</span></div><div class="v-bar"><i class="ok" style="--w:60%"></i><b style="left:100%"></b></div><span class="peq">3 d · habitual 5 d</span></div>
+          <div class="vp-fila"><div class="vp-n"><strong>Plan de cierre de faena minera</strong><span class="badge neutral">Sin base</span></div><div class="v-bar"><i class="gris" style="--w:45%"></i></div><span class="peq">4 d · sin historial</span></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="beneficios" aria-label="Beneficios">
+  <div class="wrap beneficios-in">
+    <div class="rv"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0112 0v6l1.5 2h-15z"/><path d="M10 21h4"/></svg></span><h3>Ve el atraso antes de que te lo cuenten</h3><p>Cada demora, medida frente a lo habitual de tu empresa, con alertas.</p></div>
+    <div class="rv"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg></span><h3>Pregunta en vez de perseguir</h3><p>Tu agente responde por proyectos, permisos y expertos, y propone; tú confirmas.</p></div>
+    <div class="rv"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M14 4v5h5M8 13h8M8 17h5"/></svg></span><h3>Responde más rápido las adendas</h3><p>Revisa los comentarios de la autoridad y recibe borradores con la norma citada para que tu experto los revise.</p></div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="sec" id="problema">
+  <div class="wrap">
+    <div class="centro estrecho">
+      <p class="eyebrow">Lo que resolvemos</p>
+      <h2>Dos problemas, una sola plataforma</h2>
+    </div>
+    <div class="dos-prob">
+      <article class="tile rv">
+        <span class="num">1</span>
+        <h3>Gestionar el proyecto</h3>
+        <p>Los permisos de cada proyecto viven en correos y planillas, y depender de lo que cuentan los expertos te deja siempre un paso atrás.</p>
+        <ul class="qs">
+          <li>«¿En qué va cada permiso de mi proyecto?»</li>
+          <li>«¿Este experto está tardando más de lo normal?»</li>
+          <li>«¿Qué observaciones siguen pendientes, y desde cuándo?»</li>
+        </ul>
+        <a class="ir" href="#producto">Cómo lo resolvemos →</a>
+      </article>
+      <article class="tile rv">
+        <span class="num">2</span>
+        <h3>Responder rápido a la autoridad</h3>
+        <p>Cada comentario o adenda exige leer, ubicar la norma y redactar, y ahí se pierden los días.</p>
+        <ul class="qs">
+          <li>«¿Qué nos piden en los comentarios?»</li>
+          <li>«¿Qué nos falta responder?»</li>
+          <li>«¿Cómo lo redactamos, con la norma al lado?»</li>
+        </ul>
+        <a class="ir" href="#motor">Cómo lo resolvemos →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTO: BENTO -->
+<section class="sec alt" id="producto">
+  <div class="wrap">
+    <p class="eyebrow">Producto</p>
+    <h2>Gestiona tus proyectos y responde a la autoridad, en un solo lugar</h2>
+    <div class="bento">
+
+      <article class="tile t-grande rv">
+        <h3>Proyectos y permisos requeridos</h3>
+        <p>Cada proyecto con sus permisos, tramitaciones, hitos y observaciones. Un estado claro por permiso.</p>
+        <div class="mini-lista" aria-hidden="true">
+          <div><span>Depósito de relaves</span><span class="badge warn">Más lento</span></div>
+          <div><span>Botadero de estériles</span><span class="badge ok">Habitual</span></div>
+          <div><span>Plan de cierre de faena</span><span class="badge neutral">Sin base</span></div>
+        </div>
+      </article>
+
+      <article class="tile t-tiempos rv">
+        <h3>Cada tiempo, frente a lo habitual</h3>
+        <p>Permisos y observaciones no llevan fecha límite: cada demora se compara con el historial de tu empresa. Con menos de 2 casos, dice «sin base».</p>
+        <div class="mini-barras" aria-hidden="true">
+          <div><span>Lleva</span><div class="b"><i class="rojo" style="--w:90%"></i></div><span class="peq">9 d</span></div>
+          <div><span>Habitual</span><div class="b"><i class="gris" style="--w:60%"></i></div><span class="peq">6 d</span></div>
+        </div>
+      </article>
+
+      <article class="tile t-motor rv">
+        <div class="tm-txt">
+          <p class="tm-eyebrow">Motor de permisos</p>
+          <h3>Entiende lo que exige la autoridad y te ayuda a responder</h3>
+          <p>Te acompaña en cada ronda de evaluación: te dice qué exige la autoridad, qué falta por responder y qué debes entregar en cada adenda, con la norma citada. Tu experto sabe cómo hacerlo; tú sabes qué pedirle.</p>
+          <a class="tm-link" href="#motor">Ver cómo funciona →</a>
+        </div>
+        <ol class="tm-pasos" aria-label="Qué hace el motor">
+          <li><strong>Qué se exige</strong><span>La norma y los requisitos de cada permiso, con cita.</span></li>
+          <li><strong>Qué falta</strong><span>Lo exigido frente a lo que ya respondieron tus expertos.</span></li>
+          <li><strong>Qué entregar</strong><span>Lo que debe contener la adenda, con la norma citada, en cada ronda.</span></li>
+        </ol>
+      </article>
+
+      <article class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0112 0"/><path d="M16 5.2a3.2 3.2 0 010 5.6M18 20a6 6 0 00-3-5.2"/></svg></span>
+        <h3>Control de los tiempos de respuesta</h3>
+        <p>Controla cuánto se demora cada respuesta a una observación y cada devolución del permiso a evaluación, y gestiona cada permiso con esa información.</p>
+      </article>
+
+      <article class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0112 0v6l1.5 2h-15z"/><path d="M10 21h4"/></svg></span>
+        <h3>Alertas por demora</h3>
+        <p>Aviso cuando algo tarda más que lo habitual, antes de que tengas que preguntar.</p>
+      </article>
+
+      <article class="tile rv">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5v14M5 7h9M5 12h13M5 17h7"/></svg></span>
+        <h3>Línea de tiempo por permiso</h3>
+        <p>Tramitaciones, hitos y observaciones en orden, para ver qué pasó y cuándo.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- AGENTE (oscuro) -->
+<section class="oscuro" id="agente">
+  <div class="wrap agente-grid">
+    <div class="ag-txt">
+      <p class="eyebrow">El agente</p>
+      <h2>Pregúntale. Pídele ayuda. Tú decides.</h2>
+      <p>La pantalla de inicio es una conversación: cómo van tus proyectos, los permisos, las demoras y los expertos.</p>
+      <p>Y cuando llega un comentario o una adenda, te ayuda a resolverlo: entiende qué piden, ubica la norma y prepara la respuesta para tu experto.</p>
+      <p><strong>Para crear, cambiar o eliminar algo, el agente solo propone. Tú confirmas con un botón y el servidor lo exige.</strong></p>
+    </div>
+
+    <div class="consola" id="consola">
+      <div class="c-tabs" role="tablist" aria-label="Pasos del agente">
+        <button role="tab" aria-selected="true" aria-controls="p1" id="t1">1 · Pregunta</button>
+        <button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1">2 · Te ayuda a responder</button>
+        <button role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1">3 · Propone</button>
+        <button role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1">4 · Tú confirmas</button>
+      </div>
+      <div class="c-cuerpo">
+        <div class="c-panel" role="tabpanel" id="p1" aria-labelledby="t1">
+          <div class="msg u">¿Quién está tardando más en responder observaciones?</div>
+          <div class="msg a">La Consultora Altamar tarda más que lo habitual en el depósito de relaves de Mina Cordillera Sur: lleva 9 días y lo habitual en su historial es 6 (3 casos).</div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+          <div class="msg u">¿Cómo respondemos la observación 2 de la adenda?</div>
+          <div class="msg a">Piden justificar el área de influencia por cada elemento afectado. Te dejo un borrador con la norma citada, para que lo revise tu experto:
+            <div class="borr"><span class="peq">Borrador · para revisión de tu experto</span>
+              Se justifica el área de influencia por cada elemento del medio ambiente afectado, según se detalla en el Capítulo 4 de la Adenda <span class="cita">art. 18, letra d)</span>.</div>
+          </div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+          <div class="msg u">Cambia el experto de la tramitación del depósito de relaves al Estudio Brandt &amp; Cía.</div>
+          <div class="msg a">Propongo este cambio:
+            <div class="prop"><strong>Cambiar experto de la tramitación · Depósito de relaves</strong><span>Consultora Altamar → Estudio Brandt &amp; Cía.</span>
+              <div class="confirma"><span class="btn chico">Confirmar</span><span class="btn sec chico oscuro-b">Cancelar</span></div>
+            </div>
+            <span class="peq">Todavía no se cambia nada.</span>
+          </div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+          <div class="msg a">
+            <div class="prop hecho"><strong>Cambio confirmado por ti</strong><span>Experto de la tramitación del depósito de relaves: Estudio Brandt &amp; Cía.</span></div>
+            <span class="peq">El servidor solo aplica el cambio con tu confirmación.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOTOR DE PERMISOS -->
+<section class="sec" id="motor">
+  <div class="wrap motor-grid">
+    <div class="ag-txt">
+      <p class="eyebrow">Motor de permisos</p>
+      <h2>Te acompaña en cada ronda de evaluación</h2>
+      <p>Cada comentario de la autoridad abre una nueva ronda. El motor te ayuda a entender qué se exige, a responder con la norma a mano y a preparar la siguiente adenda, ronda tras ronda, hasta cerrar el permiso.</p>
+      <ul class="checks">
+        <li>Te dice qué se exige en cada permiso, con la norma citada.</li>
+        <li>Compara lo exigido con lo ya respondido, en cada ronda.</li>
+        <li>Te indica qué debes entregar y deja un borrador de apoyo, con citas verificadas contra la fuente.</li>
+        <li>Te sugiere los próximos pasos cuando llegan nuevos comentarios.</li>
+        <li>Tu experto revisa y valida antes de presentar.</li>
+      </ul>
+    </div>
+
+    <div class="consola claro" id="consola-motor">
+      <div class="c-tabs" role="tablist" aria-label="Cómo te acompaña el motor de permisos">
+        <button role="tab" aria-selected="true" aria-controls="m1" id="mt1">1 · Qué aplica</button>
+        <button role="tab" aria-selected="false" aria-controls="m2" id="mt2" tabindex="-1">2 · Qué exigen</button>
+        <button role="tab" aria-selected="false" aria-controls="m3" id="mt3" tabindex="-1">3 · Qué entregar</button>
+        <button role="tab" aria-selected="false" aria-controls="m4" id="mt4" tabindex="-1">4 · Siguiente ronda</button>
+      </div>
+      <div class="c-cuerpo">
+        <div class="c-panel" role="tabpanel" id="m1" aria-labelledby="mt1">
+          <div class="msg u">¿Qué permisos necesita la Expansión Mina Cordillera Sur?</div>
+          <div class="msg a">Para este proyecto suelen aplicar:
+            <div class="m-list">
+              <div class="m-item"><span>Depósito de relaves</span><span class="cita">con norma citada</span></div>
+              <div class="m-item"><span>Botadero de estériles</span><span class="cita">con norma citada</span></div>
+              <div class="m-item"><span>Plan de cierre de faena minera</span><span class="cita">con norma citada</span></div>
+            </div>
+            <div class="confirma"><span class="btn chico">Agregar al proyecto</span><span class="btn sec chico">Cancelar</span></div>
+            <span class="peq">Tú confirmas antes de agregarlos.</span>
+          </div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="m2" aria-labelledby="mt2" hidden>
+          <div class="msg u">Llegó el ICSARA. ¿Qué nos exigen y qué nos falta?</div>
+          <div class="msg a">Comparé lo que exige la autoridad con lo que respondió tu experto:
+            <div class="cmp">
+              <div class="cmp-fila"><strong>Línea de base del área de influencia</strong><span class="badge ok">Respondido</span><span class="peq">Reglamento del SEIA · art. 18, letra e)</span></div>
+              <div class="cmp-fila"><strong>Justificación del área de influencia</strong><span class="badge warn">Falta</span><span class="peq">Reglamento del SEIA · art. 18, letra d)</span></div>
+            </div>
+            <span class="peq">¿Preparo un borrador para lo que falta?</span>
+          </div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="m3" aria-labelledby="mt3" hidden>
+          <div class="msg u">Sí, redáctalo.</div>
+          <div class="msg a">Para cerrar esta observación debes entregar la justificación del área de influencia por cada elemento afectado. Te dejo un borrador de apoyo:
+            <div class="borr"><span class="peq">Borrador · para revisión de tu experto</span>
+              Se justifica el área de influencia por cada elemento del medio ambiente afectado, según se detalla en el Capítulo 4 de la Adenda <span class="cita">art. 18, letra d)</span>.</div>
+            <div class="confirma"><span class="btn chico">Enviar a revisión del experto</span><span class="btn sec chico">Editar</span></div>
+          </div>
+        </div>
+        <div class="c-panel" role="tabpanel" id="m4" aria-labelledby="mt4" hidden>
+          <div class="msg a">Presentaste la Adenda 1 y la autoridad respondió con <strong>2 nuevos comentarios</strong>. Comparé con lo que ya respondiste: uno repite el tema del área de influencia y el otro es nuevo. Próximos pasos que sugiero:
+            <ol class="pasos-s">
+              <li><span><strong>Registrar los 2 comentarios</strong> en el permiso para seguir midiendo los tiempos.</span><span class="btn chico">Registrar</span></li>
+              <li><span><strong>Reutilizar lo ya respondido</strong> en el comentario repetido y redactar solo el nuevo.</span><span class="btn sec chico">Ver borrador</span></li>
+              <li><span><strong>Preparar la Adenda 2</strong> y enviarla a revisión de tu experto.</span><span class="btn sec chico">Preparar</span></li>
+            </ol>
+            <span class="peq">Tú confirmas cada acción antes de que se haga.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="sec alt" id="como-funciona">
+  <div class="wrap">
+    <p class="eyebrow">Cómo funciona</p>
+    <h2>Cuatro pasos</h2>
+    <ol class="pasos">
+      <li class="rv"><h3>Registras tus proyectos</h3><p>Cada proyecto con sus permisos requeridos.</p></li>
+      <li class="rv"><h3>El agente registra el avance</h3><p>Tramitaciones, hitos y observaciones quedan anotados con fechas, y tú confirmas lo que cambia.</p></li>
+      <li class="rv"><h3>Tus expertos responden y tramitan</h3><p>Usan la plataforma para saber qué se exige y qué entregar en cada permiso.</p></li>
+      <li class="rv"><h3>Tú ves cada demora</h3><p>Frente a lo habitual de tu empresa, con alertas y línea de tiempo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contacto">
+  <div class="wrap">
+    <div class="cta-card">
+      <h2>Solicitar una demostración</h2>
+      <p>Te mostramos la plataforma y conversamos sobre tu caso.</p>
+      <p class="contacto-linea"><span id="contacto-dato">Escríbenos a [por definir]</span> <span class="tag-prov" id="contacto-prov">PROVISORIO</span></p>
+      <p class="peq">No hay formulario: no recogemos datos personales en este sitio.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <p><span data-nombre>La plataforma</span> · Las pantallas muestran datos de demostración · <span data-anio></span></p>
+  </div>
+</footer>
+</body>
+</html>
