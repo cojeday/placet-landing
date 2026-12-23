@@ -1,5 +1,5 @@
 // ÚNICA fuente del nombre y del contacto. Para renombrar el producto o completar el contacto, se edita solo este archivo.
-// El nombre «Placet» es PROVISORIO (placet.com no está disponible). No usar «Tramio» ni «Permia».
+// El nombre «Placet» es provisorio.
 window.LANDING = {
   nombre: "Placet",
   // Contacto de la demostración. Mientras sea null el sitio muestra «escríbanos a [por definir]» marcado como provisorio.
